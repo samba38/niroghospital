@@ -1,115 +1,76 @@
-Write the objective of the assignment yourself
+# 🏥 Nirog Hospital Website
 
-### Refer to the image below:
+A clean and responsive static website designed to showcase the services, team, and mission of Nirog Hospital. Built with modern web development principles and focused on accessibility and user experience.
 
-Add UI reference image yourself
+## 🌐 Live Demo
 
-<div style="text-align: center;">
-     <!-- <img src="remove this text and add the image URL" alt="ui"> -->
-</div>
-<br/>
+👉 [Visit Nirog Hospital](https://niroghospital.ccbp.tech/)
 
-### Design Files
+---
 
-<details>
-<summary>Add Route Name</summary>
-<br/>
-Add the design files according to the route (if any) and responsiveness
+## 🧰 Tools & Libraries Used
 
-<!-- - [Extra Small (Size < 576px) and Small (Size >= 576px)](remove this text and add the image URL here)
-- [Medium (Size >= 768px), Large (Size >= 992px) and Extra Large (Size >= 1200px)](remove this text and add the image URL here) -->
+This project was built using:
 
-</details>
+- **HTML5** – Semantic structure for content and layout
+- **CSS3** – Styling and layout customization
+- **Flexbox & Media Queries** – For responsive design across screen sizes
+- **Google Fonts** – To enhance typography
+- **Font Awesome (optional)** – For consistent and scalable icons
 
-### Set Up Instructions
+---
 
-<details>
-<summary>Click to view</summary>
+## ⏳ Improvements With More Time
 
-- Download dependencies by running `npm install`
-- Start up the app using `npm start`
+If I had more development time or project scope, I'd implement the following:
 
-</details>
+- **Interactive Features:**
+  - Add a chatbot for patient inquiries using JavaScript or a library like Botpress
+  - Integrate appointment booking with form validation and backend handling
 
-### Assignment Completion Instructions
+- **Backend Integration:**
+  - Build RESTful APIs using **Node.js** and **Express**
+  - Connect to a **MongoDB** or **PostgreSQL** database for storing doctor/patient data
 
-<details>
-<summary>Functionality to be added</summary>
-<br/>
+- **Performance & SEO:**
+  - Optimize assets and images for faster loading
+  - Improve metadata and accessibility with proper alt tags and ARIA attributes
 
-The app must have the following functionalities:
+- **UI Enhancements:**
+  - Include animations using **GSAP** or **AOS.js**
+  - Build reusable components with **React** or **Svelte**
 
-- Add all the functionalities to be achieved(according to the route, if any) yourself
+---
 
-</details>
+## 🧠 Challenges Faced & Solutions
 
-### Assignment Completion Checklist
+During development, I faced a few key challenges:
 
-<details>
-<summary>Click to view</summary>
+### 📱 Responsive Design Complexity
 
-- **Along with the below points, add your checklist specific to the assignment**
+- **Challenge:** Ensuring consistent layout behavior across screen sizes
+- **Solution:** Used a mobile-first approach and employed Flexbox effectively to avoid content overlap
 
-- Read the instructions given in the assignment carefully and list down the **Assignment Completion Checklist** for the assignment and start working on it
-- The completion Checklist includes the below-mentioned points
-  - I have completed all the functionalities asked in the assignment
-  - I have used only the resources (Frameworks, Design files, APIs, third-party packages) mentioned in the assignment
-  - I have modified the README.md file based on my assignment instructions
-  - I have completed the assignment **ON TIME**
-- **Note:**
-  - Ensure that you have marked all the checklist points in your completion checklist before submitting the assignment
-  </details>
+### 🎨 Design Consistency
 
-### Quick Tips
+- **Challenge:** Maintaining a visually coherent theme while aligning sections
+- **Solution:** Selected a color palette and typography system early, then reused styling rules across components
 
-<details>
-<summary>Click to view</summary>
-<br>
+### 🧪 Testing & Debugging
 
-- Add third-party packages list yourself
-</details>
+- **Challenge:** Minor issues with content overflow and image scaling
+- **Solution:** Leveraged browser developer tools and iteratively tested across devices to resolve layout glitches
 
-### Important Note
+---
 
-<details>
-<summary>Click to view</summary>
-<br/>
+## 👤 Author
 
-- Add any important note here, like user credentials for authentication.
+- **Name:** Shiva
+- **Location:** Amberpet, TG, India
+- **Role:** Frontend Developer
 
-</details>
+---
 
-### Resources
+## 📄 License
 
-<details>
-<summary>Data Fetch URLs</summary>
-<br/>
-
-- Add the URLs list to fetch the data yourself
-
-</details>
-
-<details>
-<summary>Image URLs</summary>
-<br/>
-
-- Add the list of all image URLs needed in the assignment yourself.
-
-</details>
-
-<details>
-<summary>Colors</summary>
-<br/>
-
-Add the text and background colours to be used in the assignment yourself.
-
-<!-- <div style="background-color: #3b82f6; width: 150px; padding: 10px; color: white">Hex: #3b82f6</div> -->
-
-</details>
-
-<details>
-<summary>Font-families</summary>
-
-- Add the font-families to be used in the assignment yourself.
-
-</details>
+This project is licensed under the [MIT License](LICENSE).
