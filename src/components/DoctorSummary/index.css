@@ -1,0 +1,188 @@
+.summary-list {
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.summary-list-img {
+  height: 160px;
+  width: 200px;
+}
+
+.summary-profile {
+  margin-left: 15px;
+}
+
+.summary-list-heading {
+  color: black;
+  font-family: italic;
+  font-size: 30px;
+  margin-left: 15px;
+}
+
+.summary-list-heading-spel {
+  color: #666869;
+  font-family: Roboto;
+  font-size: 20px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+.summary-list-exper {
+  color: #666869;
+  font-family: Roboto;
+  font-size: 20px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+.summary-list-deta {
+  color: #282928;
+  font-family: italic;
+  font-size: 20px;
+
+  margin-left: 15px;
+}
+
+.summary-list-rating {
+  color: #666869;
+  font-family: Roboto;
+  font-size: 20px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+.summary-list-fee {
+  color: #666869;
+  font-family: Roboto;
+  font-size: 20px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+.summary-list-languag {
+  color: #666869;
+  font-family: Roboto;
+  font-size: 20px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+.summary-list-avail {
+  color: #666869;
+  font-family: Roboto;
+  font-size: 20px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+.summary-book-btn {
+  background-color: blue;
+  color: white;
+  height: 40px;
+  width: 90px;
+  border-radius: 10px;
+  border-width: 0px;
+}
+
+.summary-span {
+  color: #393f4f;
+  font-family: Roboto;
+  font-size: 20px;
+}
+
+@media (max-width: 767.98px){
+  .summary-list {
+  padding: 6px;
+  display: flex;
+  justify-content: center;
+}
+
+.summary-list-img {
+  height: 100px;
+  width: 150px;
+}
+
+.summary-profile {
+  margin-left: 10px;
+}
+
+.summary-list-heading {
+  color: black;
+  font-family: italic;
+  font-size: 20px;
+  margin-left: 15px;
+}
+
+.summary-list-heading-spel {
+  color: #666869;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+.summary-list-exper {
+  color: #666869;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+.summary-list-deta {
+  color: #282928;
+  font-family: italic;
+  font-size: 15px;
+
+  margin-left: 15px;
+}
+
+.summary-list-rating {
+  color: #666869;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+.summary-list-fee {
+  color: #666869;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+.summary-list-languag {
+  color: #666869;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+.summary-list-avail {
+  color: #666869;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+.summary-book-btn {
+  background-color: blue;
+  color: white;
+  height: 30px;
+  width: 80px;
+  border-radius: 10px;
+  border-width: 0px;
+  font-size: 12px;
+}
+
+.summary-span {
+  color: #393f4f;
+  font-family: Roboto;
+  font-size: 15px;
+}
+}

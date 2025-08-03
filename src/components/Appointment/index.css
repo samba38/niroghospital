@@ -1,0 +1,287 @@
+.form-sider {
+  display: flex;
+  flex-direction: column;
+  margin: 10px;
+}
+
+.input-form {
+  height: 30px;
+  width: 200px;
+}
+
+.form-heading {
+  color: black;
+  font-family: italic;
+  font-size: 30px;
+}
+
+.form-submission {
+  background-color: blue;
+  color: white;
+  height: 40px;
+  width: 90px;
+  border-radius: 10px;
+  border-width: 0px;
+}
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  padding: 20px;
+}
+
+.input-form2 {
+  height: 30px;
+  width: 200px;
+  margin-left: 20px;
+}
+
+.form-wrapper {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f2f2f2; /* Optional: light background */
+}
+
+.form-error {
+  color: red;
+  font-family: Robotic;
+  font-size: 22px;
+}
+
+.sucess-wrapper {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f2f2f2;
+}
+
+.sucess-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 600px;
+  padding: 20px;
+}
+
+.sucess-container-name {
+  color: black;
+  font-family: italic;
+  font-size: 25px;
+}
+
+.sucess-container-email {
+  color: black;
+  font-family: Robotic;
+  font-size: 20px;
+}
+
+.sucess-container-dateTime {
+  color: black;
+  font-family: Robotic;
+  font-size: 20px;
+}
+
+.sucess-container-booked {
+  color: #0a1e4f;
+  font-family: serif;
+  font-size: 30px;
+}
+
+.sucess-span {
+  color: #303640;
+  font-family: Roboto;
+  font-size: 20px;
+}
+
+.sucess-container-instructions {
+  color: black;
+  font-family: Robot0;
+  font-size: 25px;
+}
+
+.form-wrapper-heading {
+  color: #282f40;
+  font-family: serif;
+  font-size: 25px;
+}
+
+.form-instruction {
+  color: #1d2947;
+  font-family: serif;
+  font-size: 25px;
+  margin-left: 15px;
+  margin-right: 15px;
+}
+
+.sucess-conform {
+  color: #282f40;
+  font-family: serif;
+  font-size: 25px;
+}
+.back-btn {
+  background-color: blue;
+  color: white;
+  height: 40px;
+  width: 80px;
+  border-radius: 10px;
+  border-width: 0px;
+}
+
+@media (max-width: 767.98px) {
+  .form-sider {
+    display: flex;
+    flex-direction: column;
+    margin: 8px;
+  }
+
+  .input-form {
+    height: 25px;
+    width: 130px;
+  }
+
+  .form-heading {
+    color: black;
+    font-family: italic;
+    font-size: 22px;
+  }
+
+  .form-submission {
+    background-color: blue;
+    color: white;
+    height: 30px;
+    width: 90px;
+    border-radius: 10px;
+    border-width: 0px;
+  }
+  .form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    padding: 20px;
+  }
+
+  .input-form2 {
+    height: 32px;
+    width: 140px;
+    margin-left: 20px;
+  }
+
+  .form-wrapper {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #f2f2f2; /* Optional: light background */
+  }
+
+  .form-error {
+    color: red;
+    font-family: Robotic;
+    font-size: 22px;
+  }
+
+  .sucess-wrapper {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #f2f2f2;
+  }
+
+  .sucess-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    padding: 20px;
+  }
+
+  .sucess-container-name {
+    color: black;
+    font-family: italic;
+    font-size: 18px;
+  }
+
+  .sucess-container-email {
+    color: black;
+    font-family: Robotic;
+    font-size: 15px;
+  }
+
+  .sucess-container-dateTime {
+    color: black;
+    font-family: Robotic;
+    font-size: 15px;
+  }
+
+  .sucess-container-booked {
+    color: #0a1e4f;
+    font-family: serif;
+    font-size: 22px;
+  }
+
+  .sucess-span {
+    color: #303640;
+    font-family: Roboto;
+    font-size: 15px;
+  }
+
+  .sucess-container-instructions {
+    color: black;
+    font-family: Robot0;
+    font-size: 17px;
+  }
+
+  .form-wrapper-heading {
+    color: #282f40;
+    font-family: serif;
+    font-size: 17px;
+  }
+
+  .form-instruction {
+    color: #1d2947;
+    font-family: serif;
+    font-size: 17px;
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+
+  .sucess-conform {
+    color: #282f40;
+    font-family: serif;
+    font-size: 17px;
+  }
+  .back-btn {
+    background-color: blue;
+    color: white;
+    height: 30px;
+    width: 70px;
+    border-radius: 10px;
+    border-width: 0px;
+  }
+}

@@ -1,0 +1,81 @@
+.list-doctor {
+  margin: 40px;
+  list-style-type: none;
+}
+
+.list-doctor-img {
+  height: 140px;
+  width: 180px;
+  border-radius: 10px;
+}
+
+.list-doctor-heading {
+  color: #071330;
+  font-family: Roboto;
+  font-size: 25px;
+}
+
+.list-doctor-paragraph {
+  color: #393f4f;
+  font-family: Roboto;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.list-doctor-btn {
+  background-color: blue;
+  color: white;
+  height: 40px;
+  width: 80px;
+  border-radius: 10px;
+  border-width: 0px;
+}
+
+.span-list {
+  color: #303640;
+  font-family: Roboto;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+@media (max-width: 767.98px) {
+  .list-doctor {
+    margin: 30px;
+    list-style-type: none;
+  }
+
+  .list-doctor-img {
+    height: 100px;
+    width: 150px;
+    border-radius: 10px;
+  }
+
+  .list-doctor-heading {
+    color: #071330;
+    font-family: Roboto;
+    font-size: 18px;
+  }
+
+  .list-doctor-paragraph {
+    color: #393f4f;
+    font-family: Roboto;
+    font-size: 15px;
+    font-weight: bold;
+  }
+
+  .list-doctor-btn {
+    background-color: blue;
+    color: white;
+    height: 30px;
+    width: 70px;
+    border-radius: 10px;
+    border-width: 0px;
+  }
+
+  .span-list {
+    color: #303640;
+    font-family: Roboto;
+    font-size: 17px;
+    font-weight: bold;
+  }
+}

@@ -1,0 +1,54 @@
+.unorder-list-doctor {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.search-input {
+  height: 30px;
+  width: 190px;
+  color: black;
+  margin-top: 20px;
+}
+
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.landing-page-heading {
+  color: #071f38;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+  font-family: italic;
+}
+
+@media (max-width: 767.98px) {
+  .search-input {
+    height: 26px;
+    width: 170px;
+    color: black;
+    margin-top: 20px;
+  }
+
+  .home-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .landing-page-heading {
+    color: #071f38;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    font-family: italic;
+  }
+}
